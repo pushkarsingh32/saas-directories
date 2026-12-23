@@ -71,6 +71,7 @@ A curated list of product launch platforms, communities, and directories where y
 - [AI Dir](https://aidir.wiki) – AI tools directory and discovery platform.
 - [uNeed (You Need Best)](https://uneed.best) – Discover and share AI tools.
 - [Productivity Directory](https://productivity.directory) – Discover productivity tools.
+- [Tool Index](https://toolindex.net) – Curated directory of AI tools, SaaS and developer software.
 - [Toolkitly](https://www.toolkitly.com) – Platform for tech tool discussions and discoveries.
 - [MagicBox Tools](https://magicbox.tools/) – Curated tools and startup products.
 - [Twelve Tools](https://twelve.tools/) – Directory of useful tools for founders and builders.
